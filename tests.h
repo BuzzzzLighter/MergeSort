@@ -10,4 +10,4 @@ void mergeSortAllEqualTest();
 void mergeSortDuplicatesTest();
 void mergeSortReversedTest();
 void mergeSortRandomTest();
-void runAlltests();
+void runAlltests();//
