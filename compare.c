@@ -19,7 +19,7 @@ int compareDouble(void *a, void *b) {
     else
         return 1;
 }
-//íó çàóïóøñÿ ïæïææïæïæï
+//íó çàïóøñÿ ïæïææïæïæï
 int compareString(void *a, void *b) { 
     return strcmp(*(char **)a, *(char **)b); 
 }
