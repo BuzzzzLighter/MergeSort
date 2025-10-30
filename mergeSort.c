@@ -14,7 +14,7 @@ void merge(void *arr, size_t left, size_t mid, size_t right, size_t size, int (*
         printf("Memory allocation failed\n");
         return;
     }
-
+//
     char *array = (char*)arr;
 
     memcpy(leftArr, array + left * size, n1 * size);
@@ -24,7 +24,7 @@ void merge(void *arr, size_t left, size_t mid, size_t right, size_t size, int (*
 
     char *l = (char*)leftArr;
     char *r = (char*)rightArr;
-
+//
     while (i < n1 && j < n2) {
         if (compare(l + i * size, r + j * size) <= 0) {
             memcpy(array + k * size, l + i * size, size);
@@ -35,7 +35,7 @@ void merge(void *arr, size_t left, size_t mid, size_t right, size_t size, int (*
         }
         k++;
     }
-
+//
     while (i < n1) {
         memcpy(array + k * size, l + i * size, size);
         i++;
@@ -47,7 +47,7 @@ void merge(void *arr, size_t left, size_t mid, size_t right, size_t size, int (*
         j++;
         k++;
     }
-
+//
     free(leftArr);
     free(rightArr);
 }
